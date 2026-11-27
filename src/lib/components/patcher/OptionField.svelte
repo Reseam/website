@@ -61,7 +61,7 @@
 		</Label.Root>
 		{#if presets.length > 0 && draft.kind === 'text' && option.allows_custom !== false}
 			<div class="flex flex-wrap gap-2" role="group" aria-label={title}>
-				{#each presets as preset (preset.value)}
+				{#each presets as preset}
 					<button
 						type="button"
 						aria-pressed={draft.value === preset.value}
@@ -121,7 +121,7 @@
 			<Select
 				{id}
 				value={draft.value}
-				items={presets.map((preset) => preset.value)}
+				items={[...new Set(presets.map((preset) => preset.value))]}
 				labelOf={(value) => presets.find((preset) => preset.value === value)?.label ?? value}
 				invalid={!!error}
 				{describedby}
