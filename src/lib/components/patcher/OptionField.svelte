@@ -16,10 +16,12 @@
 		draft,
 		error,
 		id,
+		presets,
 		onchange,
 	}: {
 		option: OptionDeclaration;
 		text: OptionText;
+		presets: { label: string; value: string }[];
 		draft: OptionDraft;
 		error: string | null;
 		id: string;
@@ -57,6 +59,20 @@
 					class="text-body-medium text-on-surface-variant">{m.option_required_label()}</span
 				>{/if}
 		</Label.Root>
+		{#if presets.length > 0 && draft.kind === 'text' && option.allows_custom !== false}
+			<div class="flex flex-wrap gap-2" role="group" aria-label={title}>
+				{#each presets as preset (preset.value)}
+					<button
+						type="button"
+						aria-pressed={draft.value === preset.value}
+						class={buttonClass(draft.value === preset.value ? 'primary' : 'outline', 'sm')}
+						onclick={() => onchange({ kind: 'text', value: preset.value })}
+					>
+						<bdi>{preset.label}</bdi>
+					</button>
+				{/each}
+			</div>
+		{/if}
 		{#if draft.kind === 'path'}
 			<div class="flex flex-wrap items-center gap-2">
 				<label class={buttonClass('outline', 'sm')}>
@@ -101,6 +117,16 @@
 					</span>
 				{/if}
 			</div>
+		{:else if presets.length > 0 && option.allows_custom === false}
+			<Select
+				{id}
+				value={draft.value}
+				items={presets.map((preset) => preset.value)}
+				labelOf={(value) => presets.find((preset) => preset.value === value)?.label ?? value}
+				invalid={!!error}
+				{describedby}
+				onchange={(value) => onchange({ kind: 'text', value })}
+			/>
 		{:else if option.valid_values?.length}
 			<Select
 				{id}

@@ -84,6 +84,7 @@
 					<OptionField
 						{option}
 						text={optionText(option.key)}
+						presets={patcher.presets(optionText(option.key))}
 						id="option-{key}-{option.key}"
 						draft={patcher.draft(patch, option.key)}
 						error={patcher.optionError(patch, option.key)}

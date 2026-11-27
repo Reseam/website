@@ -9,6 +9,7 @@ import {
 	type BundleMetadata,
 	type InspectResponse,
 	type MountedFile,
+	type OptionText,
 	type OptionValue,
 	type PatchMetadata,
 	type PatchPhase,
@@ -27,7 +28,14 @@ import { m } from '#lib/paraglide/messages.js';
 import { getLocale } from '#lib/paraglide/runtime.js';
 import { sortFiles, type AppInput } from './inputs';
 import { fetchOfficialBundle, OFFICIAL_SIGNER, type OfficialBundle } from './official';
-import { draftProblem, draftValue, initialDraft, problemText, type OptionDraft } from './options';
+import {
+	draftProblem,
+	draftValue,
+	initialDraft,
+	presetDrafts,
+	problemText,
+	type OptionDraft,
+} from './options';
 import { describe } from './problems';
 import { reference } from './patches';
 import * as storage from './storage';
@@ -253,6 +261,10 @@ export class Patcher {
 
 	setDraft(patch: PatchMetadata, option: string, draft: OptionDraft) {
 		this.drafts.set(draftKey(reference(patch), option), draft);
+	}
+
+	presets(text: OptionText): { label: string; value: string }[] {
+		return this.tools ? presetDrafts(this.tools, text) : [];
 	}
 
 	optionError(patch: PatchMetadata, option: string): string | null {

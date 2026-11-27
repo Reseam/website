@@ -27,8 +27,10 @@
 						types[option.option_type](),
 						option.required && m.option_required(),
 						option.default_value && m.option_default({ value: show(option.default_value.value) }),
-						option.valid_values?.length &&
-							m.option_choices({ values: option.valid_values.join(', ') }),
+						text?.presets?.length
+							? m.option_choices({ values: text.presets.map((preset) => preset.label).join(', ') })
+							: option.valid_values?.length &&
+								m.option_choices({ values: option.valid_values.join(', ') }),
 					]
 						.filter(Boolean)
 						.join(' · ')}

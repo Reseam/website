@@ -3,6 +3,7 @@ import type {
 	MountedFile,
 	OptionDeclaration,
 	OptionProblem,
+	OptionText,
 	OptionValue,
 } from '@reseam/browser';
 import { m } from '#lib/paraglide/messages.js';
@@ -22,6 +23,17 @@ export function initialDraft(tools: EngineTools, option: OptionDeclaration): Opt
 		default:
 			return { kind: 'text', value: value ? tools.optionText(value) : '' };
 	}
+}
+
+/** An option's presets as the draft text each one sets, under its translated label. */
+export function presetDrafts(
+	tools: EngineTools,
+	text: OptionText
+): { label: string; value: string }[] {
+	return (text.presets ?? []).map((preset) => ({
+		label: preset.label,
+		value: tools.optionText(preset.value),
+	}));
 }
 
 /** Why typed text is not a value of the option; the engine reads it as the CLI and Manager do. */
