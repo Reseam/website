@@ -11,6 +11,7 @@
 		dot = false,
 		variant = 'ghost',
 		iconSize = 18,
+		class: className,
 	}: {
 		label: string;
 		icon: Component<{ size?: number }>;
@@ -19,6 +20,7 @@
 		dot?: boolean;
 		variant?: ButtonVariant;
 		iconSize?: number;
+		class?: string;
 	} = $props();
 </script>
 
@@ -31,7 +33,7 @@
 			{onclick}
 			type={href ? undefined : 'button'}
 			aria-label={label}
-			class="relative {buttonClass(variant, 'icon')}"
+			class={['relative', buttonClass(variant, 'icon'), className]}
 		>
 			<Icon size={iconSize} />
 			{#if dot}<span class="absolute end-2 top-2 size-2 rounded-full bg-primary ring-2 ring-surface"
