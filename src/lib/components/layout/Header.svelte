@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Download from '@lucide/svelte/icons/download';
 	import Megaphone from '@lucide/svelte/icons/megaphone';
 	import Menu from '@lucide/svelte/icons/menu';
 	import Settings from '@lucide/svelte/icons/settings';
@@ -61,7 +62,12 @@
 				dot={unread}
 			/>
 			{#if locales.length > 1}<LanguageMenu />{/if}
-			<IconLink label={m.nav_settings()} icon={Settings} onclick={() => (settingsOpen = true)} />
+			<div class="hidden md:contents">
+				<IconLink label={m.nav_settings()} icon={Settings} onclick={() => (settingsOpen = true)} />
+			</div>
+			<div class="contents md:hidden">
+				<IconLink label={m.nav_download()} icon={Download} href={localizeHref('/download/')} />
+			</div>
 			<Collapsible.Trigger
 				class="md:hidden {buttonClass('ghost', 'icon')}"
 				aria-label={m.nav_menu()}
@@ -76,6 +82,16 @@
 			class="container-page flex flex-col border-b border-outline-variant pb-3"
 		>
 			{@render links(true)}
+			<button
+				type="button"
+				class="py-3 text-start text-label-large text-on-surface-variant transition-colors hover:text-on-surface"
+				onclick={() => {
+					menuOpen = false;
+					settingsOpen = true;
+				}}
+			>
+				{m.nav_settings()}
+			</button>
 		</nav>
 	</Collapsible.Content>
 </Collapsible.Root>
