@@ -1,3 +1,4 @@
+import { localized } from '#lib/announcements.ts';
 import { fetchAnnouncements, fetchManagerIndex, fetchPatchesIndex } from '#lib/api.ts';
 import { mediaOf, parseNotes, type ReleaseNotes } from '#lib/notes.ts';
 import type { ReleaseIndex } from '@reseam/browser';
@@ -53,7 +54,7 @@ export function updateEntries(
 				notes: parseNotes(release.description),
 				downloadUrl: release.download_url,
 			}));
-	const news = announcements.map((announcement): NewsEntry => ({
+	const news = announcements.map(localized).map((announcement): NewsEntry => ({
 		kind: 'news',
 		key: String(announcement.id),
 		title: announcement.title,
@@ -65,13 +66,16 @@ export function updateEntries(
 	);
 }
 
-export async function loadUpdates(apiUrl: string, fetcher: typeof fetch = fetch) {
-	const [patches, manager, announcements] = await Promise.all([
+export function fetchUpdateSources(apiUrl: string, fetcher: typeof fetch = fetch) {
+	return Promise.all([
 		fetchPatchesIndex(apiUrl, fetcher),
 		fetchManagerIndex(apiUrl, fetcher),
 		fetchAnnouncements(apiUrl, fetcher),
 	]);
-	return updateEntries(patches, manager, announcements);
+}
+
+export async function loadUpdates(apiUrl: string, fetcher: typeof fetch = fetch) {
+	return updateEntries(...(await fetchUpdateSources(apiUrl, fetcher)));
 }
 
 export const entryPath = (entry: Pick<UpdateEntry, 'kind' | 'key'>) =>

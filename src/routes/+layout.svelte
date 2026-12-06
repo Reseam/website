@@ -4,7 +4,7 @@
 	import { onMount } from 'svelte';
 	import { beforeNavigate, onNavigate } from '$app/navigation';
 	import { fetchAnnouncements } from '#lib/api.ts';
-	import { newestFirst } from '#lib/announcements.ts';
+	import { newest } from '#lib/announcements.ts';
 	import { reading } from '#lib/announcements.svelte.ts';
 	import AnnouncementBar from '#lib/components/layout/AnnouncementBar.svelte';
 	import Footer from '#lib/components/layout/Footer.svelte';
@@ -16,7 +16,7 @@
 
 	const latest = fresh(
 		() => data.latest,
-		async (apiUrl) => newestFirst(await fetchAnnouncements(apiUrl))[0] ?? null
+		async (apiUrl) => newest(await fetchAnnouncements(apiUrl))
 	);
 
 	onMount(reading.restore);

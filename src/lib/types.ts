@@ -32,6 +32,12 @@ export type CommunityDetail = CommunityBundle & {
 
 export type AnnouncementLevel = 0 | 1 | 2 | 3;
 
+export type AnnouncementTranslation = {
+	locale: string;
+	title: string;
+	content: string | null;
+};
+
 export type Announcement = {
 	id: number;
 	author: string | null;
@@ -41,6 +47,7 @@ export type Announcement = {
 	created_at: string;
 	archived_at: string | null;
 	tags: string[];
+	translations: AnnouncementTranslation[];
 };
 
 export type RequestStatus = 'open' | 'shipped' | 'closed' | 'hidden';

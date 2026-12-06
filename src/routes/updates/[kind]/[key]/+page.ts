@@ -2,9 +2,11 @@ import { error } from '@sveltejs/kit';
 import { browser } from '$app/env';
 import { buildCache } from '#lib/build-cache.ts';
 import { DEFAULT_API_URL, settings } from '#lib/settings.svelte.ts';
-import { loadUpdates } from '#lib/updates.ts';
+import { fetchUpdateSources, updateEntries } from '#lib/updates.ts';
 
-const updates = buildCache(loadUpdates);
+const sources = buildCache(fetchUpdateSources);
+const updates = async (apiUrl: string, fetcher: typeof fetch) =>
+	updateEntries(...(await sources(apiUrl, fetcher)));
 
 export async function entries() {
 	return (await updates(DEFAULT_API_URL, fetch)).map(({ kind, key }) => ({ kind, key }));
