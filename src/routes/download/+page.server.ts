@@ -15,7 +15,11 @@ export async function load({ fetch }) {
 		if (!response.ok) throw new Error(`${repo} release lookup returned ${response.status}`);
 		return response.json();
 	};
-	const [cli, gmscore] = await Promise.all([latest('reseam'), latest('gmscore')]);
+	const [cli, keyring, gmscore] = await Promise.all([
+		latest('reseam'),
+		latest('keyring'),
+		latest('gmscore'),
+	]);
 	const gmscoreVersion = gmscore.tag_name.replace(/^v/, '');
 	const gmscoreFile = (name: string) =>
 		`https://cdn.reseam.app/gmscore/${encodeURIComponent(gmscore.tag_name)}/${name}`;
@@ -30,10 +34,13 @@ export async function load({ fetch }) {
 				url: `https://cdn.reseam.app/engine/${encodeURIComponent(cli.tag_name)}/${name}`,
 			})),
 		},
+		keyring: {
+			version: keyring.tag_name.replace(/^v/, ''),
+			url: `https://cdn.reseam.app/keyring/${encodeURIComponent(keyring.tag_name)}/reseam-keyring.apk`,
+		},
 		// File names as the GmsCore release workflow uploads them.
 		gmscore: {
 			version: gmscoreVersion,
-			publishedAt: gmscore.published_at,
 			builds: [
 				{
 					title: 'Android',

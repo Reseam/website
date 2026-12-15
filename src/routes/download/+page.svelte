@@ -7,6 +7,7 @@
 	import DownloadRow from '#lib/components/download/DownloadRow.svelte';
 	import Logo from '#lib/components/layout/Logo.svelte';
 	import PageMeta from '#lib/components/layout/PageMeta.svelte';
+	import Badge from '#lib/components/ui/Badge.svelte';
 	import Button from '#lib/components/ui/Button.svelte';
 	import Panel from '#lib/components/ui/Panel.svelte';
 	import PanelHeader from '#lib/components/ui/PanelHeader.svelte';
@@ -36,6 +37,10 @@
 </script>
 
 <PageMeta title={m.download_meta_title()} description={m.download_meta_description()} />
+
+{#snippet appVersion(version: string)}
+	<span class="ms-auto text-body-small text-on-surface-variant">{version}</span>
+{/snippet}
 
 {#snippet logo()}<Logo class="size-7" />{/snippet}
 
@@ -85,20 +90,36 @@
 			</PanelSection>
 		</Panel>
 
-		<Panel labelledby="gmscore">
+		<Panel labelledby="google">
 			<PanelHeader
-				id="gmscore"
+				id="google"
 				icon={KeyRound}
-				title="GmsCore"
-				subtitle={m.download_released({
-					version: data.gmscore.version,
-					date: shortDate(data.gmscore.publishedAt),
-				})}
+				title={m.download_google_title()}
+				subtitle={m.download_google_subtitle()}
 			/>
 			<PanelSection class="grid gap-3">
-				<p class="text-body-medium text-on-surface-variant">
-					{m.download_gmscore_text()}
-				</p>
+				<div>
+					<h3 class="flex items-center gap-2 text-title-medium">
+						Reseam Keyring <Badge tone="primary">{m.download_default()}</Badge>
+						{@render appVersion(data.keyring.version)}
+					</h3>
+					<p class="text-body-medium text-on-surface-variant">{m.download_keyring_text()}</p>
+				</div>
+				<ul class="overflow-hidden rounded-lg border border-outline-variant">
+					<DownloadRow
+						title="Android"
+						detail={m.download_keyring_manual()}
+						href={data.keyring.url}
+					/>
+				</ul>
+			</PanelSection>
+			<PanelSection class="grid gap-3">
+				<div>
+					<h3 id="gmscore" class="flex scroll-mt-6 items-center gap-2 text-title-medium">
+						GmsCore {@render appVersion(data.gmscore.version)}
+					</h3>
+					<p class="text-body-medium text-on-surface-variant">{m.download_gmscore_text()}</p>
+				</div>
 				<ul
 					class="divide-y divide-outline-variant overflow-hidden rounded-lg border border-outline-variant"
 				>
