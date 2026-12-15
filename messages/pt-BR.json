@@ -312,7 +312,7 @@
 	"download_cli_released": "Versão {version} · Lançada em {date} · Para autores de patches",
 	"download_android_installs": "Seu celular pode pedir que você permita instalações pelo navegador.",
 	"download_other": "Outros downloads",
-	"download_gmscore_text": "Apps com patches que fazem login com uma conta do Google precisam do GmsCore. Ele é instalado ao lado do Google Play Services e não o substitui.",
+	"download_gmscore_text": "Apps com patches fazem login no Google pelo Reseam Keyring, que eles configuram no primeiro login. Você só precisa do GmsCore em smartphones sem o Google Play Services ou se mudou o nome do pacote do app ao aplicar os patches. Ele é instalado ao lado do Google Play Services e não o substitui.",
 	"download_gmscore_standard": "A maioria dos celulares",
 	"download_gmscore_huawei": "Celulares Huawei",
 	"download_cli_detail": "64 bits",

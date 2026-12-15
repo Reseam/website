@@ -312,7 +312,7 @@
 	"download_cli_released": "Versión {version} · Publicada el {date} · Para autores de parches",
 	"download_android_installs": "Puede que tu teléfono te pida permitir instalaciones desde tu navegador.",
 	"download_other": "Otras descargas",
-	"download_gmscore_text": "Las apps parcheadas que inician sesión con una cuenta de Google necesitan GmsCore. Se instala junto a los Servicios de Google Play y no los reemplaza.",
+	"download_gmscore_text": "Las apps parcheadas inician sesión en Google con Reseam Keyring, que configuran la primera vez que inicias sesión. Solo necesitas GmsCore en teléfonos sin los Servicios de Google Play o si cambiaste el nombre del paquete de la app al parchearla. Se instala junto a los Servicios de Google Play y no los reemplaza.",
 	"download_gmscore_standard": "La mayoría de los teléfonos",
 	"download_gmscore_huawei": "Teléfonos Huawei",
 	"download_cli_detail": "64 bits",

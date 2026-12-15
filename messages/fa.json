@@ -312,7 +312,7 @@
 	"download_cli_released": "نسخهٔ {version} · منتشرشده در {date} · برای سازندگان وصله",
 	"download_android_installs": "ممکن است تلفنتان از شما بخواهد نصب از مرورگر را مجاز کنید.",
 	"download_other": "بارگیری‌های دیگر",
-	"download_gmscore_text": "برنامه‌های وصله‌شده‌ای که با حساب Google وارد می‌شوند به GmsCore نیاز دارند. GmsCore در کنار خدمات Google Play نصب می‌شود و جایگزین آن نمی‌شود.",
+	"download_gmscore_text": "برنامه‌های وصله‌شده از طریق Reseam Keyring وارد Google می‌شوند و آن را در نخستین ورود راه‌اندازی می‌کنند. فقط در تلفن‌های بدون خدمات Google Play، یا اگر هنگام وصله کردن نام بستهٔ برنامه را تغییر داده باشید، به GmsCore نیاز دارید. GmsCore در کنار خدمات Google Play نصب می‌شود و جایگزین آن نمی‌شود.",
 	"download_gmscore_standard": "بیشتر تلفن‌ها",
 	"download_gmscore_huawei": "تلفن‌های Huawei",
 	"download_cli_detail": "۶۴ بیتی",

@@ -312,7 +312,7 @@
 	"download_cli_released": "Version {version} · Released {date} · For patch authors",
 	"download_android_installs": "Your phone may ask you to allow installs from your browser.",
 	"download_other": "Other downloads",
-	"download_gmscore_text": "Patched apps that sign in with a Google account need GmsCore. It installs next to Google Play Services and doesn't replace it.",
+	"download_gmscore_text": "Patched apps sign in to Google through Reseam Keyring, which they set up at the first sign-in. You only need GmsCore on phones without Google Play Services, or if you changed the app's package name when patching. It installs next to Google Play Services and doesn't replace it.",
 	"download_gmscore_standard": "Most phones",
 	"download_gmscore_huawei": "Huawei phones",
 	"download_cli_detail": "64-bit",

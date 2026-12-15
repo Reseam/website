@@ -312,7 +312,7 @@
 	"download_cli_released": "เวอร์ชัน {version} · เผยแพร่เมื่อ {date} · สำหรับผู้สร้างแพตช์",
 	"download_android_installs": "โทรศัพท์ของคุณอาจขอให้อนุญาตการติดตั้งจากเบราว์เซอร์",
 	"download_other": "ไฟล์ดาวน์โหลดอื่นๆ",
-	"download_gmscore_text": "แอปที่แพตช์แล้วซึ่งลงชื่อเข้าใช้ด้วยบัญชี Google ต้องใช้ GmsCore ติดตั้งควบคู่กับบริการ Google Play และไม่ได้แทนที่",
+	"download_gmscore_text": "แอปที่แพตช์แล้วลงชื่อเข้าใช้ Google ผ่าน Reseam Keyring ซึ่งแอปจะตั้งค่าให้เมื่อลงชื่อเข้าใช้ครั้งแรก คุณต้องใช้ GmsCore เฉพาะในโทรศัพท์ที่ไม่มีบริการ Google Play หรือเมื่อคุณเปลี่ยนชื่อแพ็กเกจของแอปตอนแพตช์ ติดตั้งควบคู่กับบริการ Google Play และไม่ได้แทนที่",
 	"download_gmscore_standard": "โทรศัพท์ส่วนใหญ่",
 	"download_gmscore_huawei": "โทรศัพท์ Huawei",
 	"download_cli_detail": "64 บิต",

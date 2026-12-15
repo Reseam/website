@@ -312,7 +312,7 @@
 	"download_cli_released": "الإصدار {version} · صدر في {date} · لمؤلفي التعديلات",
 	"download_android_installs": "قد يطلب منك هاتفك السماح بالتثبيت من متصفحك.",
 	"download_other": "تنزيلات أخرى",
-	"download_gmscore_text": "تحتاج التطبيقات المعدَّلة التي تسجّل الدخول بحساب Google إلى GmsCore. يُثبَّت بجانب خدمات Google Play ولا يحل محلها.",
+	"download_gmscore_text": "تسجّل التطبيقات المعدَّلة الدخول إلى Google عبر Reseam Keyring، الذي تُعِدّه عند أول تسجيل دخول. لا تحتاج إلى GmsCore إلا على الهواتف التي لا تتضمن خدمات Google Play، أو إذا غيّرت اسم حزمة التطبيق عند تعديله. يُثبَّت بجانب خدمات Google Play ولا يحل محلها.",
 	"download_gmscore_standard": "معظم الهواتف",
 	"download_gmscore_huawei": "هواتف Huawei",
 	"download_cli_detail": "64 بت",

@@ -312,7 +312,7 @@
 	"download_cli_released": "Sürüm {version} · Yayın tarihi {date} · Yama yazarları için",
 	"download_android_installs": "Telefonunuz, tarayıcınızdan yüklemeye izin vermenizi isteyebilir.",
 	"download_other": "Diğer indirmeler",
-	"download_gmscore_text": "Google hesabıyla oturum açan yamalanmış uygulamalar GmsCore gerektirir. Google Play Hizmetleri'nin yanına yüklenir ve onun yerini almaz.",
+	"download_gmscore_text": "Yamalanmış uygulamalar Google'da Reseam Keyring ile oturum açar ve onu ilk oturum açmada kurar. GmsCore yalnızca Google Play Hizmetleri olmayan telefonlarda veya yamalarken uygulamanın paket adını değiştirdiyseniz gerekir. Google Play Hizmetleri'nin yanına yüklenir ve onun yerini almaz.",
 	"download_gmscore_standard": "Çoğu telefon",
 	"download_gmscore_huawei": "Huawei telefonlar",
 	"download_cli_detail": "64 bit",

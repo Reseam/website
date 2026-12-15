@@ -312,7 +312,7 @@
 	"download_cli_released": "Версия {version} · Выпущена {date} · Для авторов патчей",
 	"download_android_installs": "Телефон может попросить разрешить установку из браузера.",
 	"download_other": "Другие загрузки",
-	"download_gmscore_text": "Пропатченным приложениям, которые входят через аккаунт Google, нужен GmsCore. Он устанавливается рядом с сервисами Google Play и не заменяет их.",
+	"download_gmscore_text": "Пропатченные приложения входят в Google через Reseam Keyring, который настраивают при первом входе. GmsCore нужен только на телефонах без сервисов Google Play или если при установке патчей вы изменили имя пакета приложения. Он устанавливается рядом с сервисами Google Play и не заменяет их.",
 	"download_gmscore_standard": "Большинство телефонов",
 	"download_gmscore_huawei": "Телефоны Huawei",
 	"download_cli_detail": "64-бит",

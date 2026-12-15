@@ -312,7 +312,7 @@
 	"download_cli_released": "Versi {version} · Dirilis {date} · Untuk pembuat patch",
 	"download_android_installs": "Ponsel Anda mungkin meminta Anda mengizinkan pemasangan dari browser.",
 	"download_other": "Download lainnya",
-	"download_gmscore_text": "Aplikasi yang di-patch dan login dengan akun Google memerlukan GmsCore. GmsCore dipasang di samping Layanan Google Play dan tidak menggantikannya.",
+	"download_gmscore_text": "Aplikasi yang di-patch login ke Google melalui Reseam Keyring, yang disiapkan saat login pertama. Anda hanya memerlukan GmsCore di ponsel tanpa Layanan Google Play, atau jika Anda mengubah nama paket aplikasi saat mem-patch. GmsCore dipasang di samping Layanan Google Play dan tidak menggantikannya.",
 	"download_gmscore_standard": "Sebagian besar ponsel",
 	"download_gmscore_huawei": "Ponsel Huawei",
 	"download_cli_detail": "64-bit",

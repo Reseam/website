@@ -312,7 +312,7 @@
 	"download_cli_released": "Wersja {version} · Wydano {date} · Dla autorów łatek",
 	"download_android_installs": "Telefon może poprosić o zezwolenie na instalowanie z przeglądarki.",
 	"download_other": "Inne pliki do pobrania",
-	"download_gmscore_text": "Załatane aplikacje logujące się kontem Google wymagają GmsCore. Instaluje się obok Usług Google Play i ich nie zastępuje.",
+	"download_gmscore_text": "Załatane aplikacje logują się do Google przez Reseam Keyring, który konfigurują przy pierwszym logowaniu. GmsCore jest potrzebny tylko na telefonach bez Usług Google Play lub gdy podczas łatania zmieniono nazwę pakietu aplikacji. Instaluje się obok Usług Google Play i ich nie zastępuje.",
 	"download_gmscore_standard": "Większość telefonów",
 	"download_gmscore_huawei": "Telefony Huawei",
 	"download_cli_detail": "64-bitowy",

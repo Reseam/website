@@ -312,7 +312,7 @@
 	"download_cli_released": "版本 {version} · 發布於 {date} · 適合修補程式作者",
 	"download_android_installs": "你的手機可能會要求你允許透過瀏覽器安裝應用程式。",
 	"download_other": "其他下載項目",
-	"download_gmscore_text": "需要以 Google 帳戶登入的已修補應用程式需要 GmsCore。它會與 Google Play 服務並存安裝，不會取代它。",
+	"download_gmscore_text": "修補後的應用程式透過 Reseam Keyring 登入 Google，並在首次登入時完成設定。只有在沒有 Google Play 服務的手機上，或你在修補時變更了應用程式套件名稱，才需要 GmsCore。它會與 Google Play 服務並存安裝，不會取代它。",
 	"download_gmscore_standard": "大多數手機",
 	"download_gmscore_huawei": "華為手機",
 	"download_cli_detail": "64 位元",

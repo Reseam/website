@@ -312,7 +312,7 @@
 	"download_cli_released": "Phiên bản {version} · Phát hành {date} · Dành cho tác giả bản vá",
 	"download_android_installs": "Điện thoại có thể yêu cầu bạn cho phép cài đặt từ trình duyệt.",
 	"download_other": "Nội dung tải xuống khác",
-	"download_gmscore_text": "Ứng dụng đã vá đăng nhập bằng tài khoản Google cần GmsCore. GmsCore được cài bên cạnh Dịch vụ Google Play và không thay thế dịch vụ này.",
+	"download_gmscore_text": "Ứng dụng đã vá đăng nhập vào Google qua Reseam Keyring và tự thiết lập khi bạn đăng nhập lần đầu. Bạn chỉ cần GmsCore trên điện thoại không có Dịch vụ Google Play, hoặc nếu bạn đã đổi tên gói của ứng dụng khi vá. GmsCore được cài bên cạnh Dịch vụ Google Play và không thay thế dịch vụ này.",
 	"download_gmscore_standard": "Hầu hết điện thoại",
 	"download_gmscore_huawei": "Điện thoại Huawei",
 	"download_cli_detail": "64-bit",

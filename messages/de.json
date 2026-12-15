@@ -312,7 +312,7 @@
 	"download_cli_released": "Version {version} · Veröffentlicht am {date} · Für Patch-Autoren",
 	"download_android_installs": "Dein Handy fragt vielleicht, ob du Installationen aus deinem Browser erlaubst.",
 	"download_other": "Weitere Downloads",
-	"download_gmscore_text": "Gepatchte Apps, die sich mit einem Google-Konto anmelden, brauchen GmsCore. Es wird neben den Google Play-Diensten installiert und ersetzt sie nicht.",
+	"download_gmscore_text": "Gepatchte Apps melden sich über Reseam Keyring bei Google an und richten es bei der ersten Anmeldung ein. GmsCore brauchst du nur auf Smartphones ohne Google Play-Dienste oder wenn du beim Patchen den Paketnamen der App geändert hast. Es wird neben den Google Play-Diensten installiert und ersetzt sie nicht.",
 	"download_gmscore_standard": "Die meisten Handys",
 	"download_gmscore_huawei": "Huawei-Handys",
 	"download_cli_detail": "64 Bit",

@@ -312,7 +312,7 @@
 	"download_cli_released": "वर्शन {version} · {date} को जारी · पैच बनाने वालों के लिए",
 	"download_android_installs": "आपका फ़ोन आपसे ब्राउज़र से इंस्टॉल करने की अनुमति माँग सकता है।",
 	"download_other": "दूसरे डाउनलोड",
-	"download_gmscore_text": "जो पैच किए गए ऐप Google अकाउंट से साइन इन करते हैं, उन्हें GmsCore चाहिए। यह Google Play Services के साथ इंस्टॉल होता है और उसकी जगह नहीं लेता।",
+	"download_gmscore_text": "पैच किए गए ऐप Reseam Keyring से Google में साइन इन करते हैं, जिसे वे पहली बार साइन इन करते समय सेट अप करते हैं। GmsCore सिर्फ़ उन फ़ोन पर चाहिए जिनमें Google Play Services नहीं है, या तब जब आपने पैच करते समय ऐप का पैकेज नाम बदला हो। यह Google Play Services के साथ इंस्टॉल होता है और उसकी जगह नहीं लेता।",
 	"download_gmscore_standard": "ज़्यादातर फ़ोन",
 	"download_gmscore_huawei": "Huawei फ़ोन",
 	"download_cli_detail": "64-बिट",

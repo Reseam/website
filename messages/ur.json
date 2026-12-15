@@ -312,7 +312,7 @@
 	"download_cli_released": "ورژن {version} · ریلیز {date} · پیچ مصنفین کے لیے",
 	"download_android_installs": "ہو سکتا ہے آپ کا فون آپ سے براؤزر کے ذریعے انسٹال کرنے کی اجازت مانگے۔",
 	"download_other": "دیگر ڈاؤن لوڈز",
-	"download_gmscore_text": "Google اکاؤنٹ سے سائن ان کرنے والی پیچ شدہ ایپس کو GmsCore کی ضرورت ہوتی ہے۔ یہ Google Play Services کے ساتھ انسٹال ہوتا ہے اور اس کی جگہ نہیں لیتا۔",
+	"download_gmscore_text": "پیچ شدہ ایپس Reseam Keyring کے ذریعے Google میں سائن ان کرتی ہیں، جسے وہ پہلی بار سائن ان پر سیٹ اپ کرتی ہیں۔ GmsCore صرف ان فونز پر چاہیے جن میں Google Play Services نہ ہو، یا اگر آپ نے پیچ کرتے وقت ایپ کا پیکج نام بدلا ہو۔ یہ Google Play Services کے ساتھ انسٹال ہوتا ہے اور اس کی جگہ نہیں لیتا۔",
 	"download_gmscore_standard": "زیادہ تر فونز",
 	"download_gmscore_huawei": "Huawei فونز",
 	"download_cli_detail": "64 بٹ",

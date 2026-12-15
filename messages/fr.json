@@ -312,7 +312,7 @@
 	"download_cli_released": "Version {version} · Publiée le {date} · Pour les auteurs de patchs",
 	"download_android_installs": "Votre téléphone peut vous demander d’autoriser les installations depuis votre navigateur.",
 	"download_other": "Autres téléchargements",
-	"download_gmscore_text": "Les applications patchées qui se connectent avec un compte Google ont besoin de GmsCore. Il s’installe à côté des services Google Play et ne les remplace pas.",
+	"download_gmscore_text": "Les applications patchées se connectent à Google avec Reseam Keyring, qu’elles configurent à la première connexion. Vous n’avez besoin de GmsCore que sur les téléphones sans services Google Play, ou si vous avez changé le nom de paquet de l’application en la patchant. Il s’installe à côté des services Google Play et ne les remplace pas.",
 	"download_gmscore_standard": "La plupart des téléphones",
 	"download_gmscore_huawei": "Téléphones Huawei",
 	"download_cli_detail": "64 bits",
