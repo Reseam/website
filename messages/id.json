@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "Rilis pemeliharaan tanpa perubahan yang perlu dicatat. Berjalan di engine {engine}.",
 	"updates_patches": "Patch",
 	"updates_announcements": "Pengumuman",
+	"updates_prerelease": "Pra-rilis",
 	"updates_meta_title": "Update · Reseam",
 	"updates_title": "Update",
 	"updates_lead": "Rilis Reseam Patches dan Reseam Manager, serta berita dari Reseam.",

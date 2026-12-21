@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "Wydanie konserwacyjne bez istotnych zmian. Działa na silniku {engine}.",
 	"updates_patches": "Łatki",
 	"updates_announcements": "Ogłoszenia",
+	"updates_prerelease": "Wydanie przedpremierowe",
 	"updates_meta_title": "Aktualizacje · Reseam",
 	"updates_title": "Aktualizacje",
 	"updates_lead": "Wydania Reseam Patches i Reseam Manager oraz wiadomości od Reseam.",

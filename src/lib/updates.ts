@@ -13,6 +13,7 @@ export type ReleaseEntry = {
 	key: string;
 	title: string;
 	date: string;
+	prerelease: boolean;
 	notes: ReleaseNotes;
 	downloadUrl: string;
 };
@@ -44,16 +45,15 @@ export function updateEntries(
 	announcements: Announcement[]
 ): UpdateEntry[] {
 	const releases = (kind: ReleaseKind, index: ReleaseIndex): ReleaseEntry[] =>
-		index.releases
-			.filter((release) => !release.prerelease)
-			.map((release) => ({
-				kind,
-				key: release.version,
-				title: `${PRODUCTS[kind]} ${release.version}`,
-				date: release.created_at,
-				notes: parseNotes(release.description),
-				downloadUrl: release.download_url,
-			}));
+		index.releases.map((release) => ({
+			kind,
+			key: release.version,
+			title: `${PRODUCTS[kind]} ${release.version}`,
+			date: release.created_at,
+			prerelease: release.prerelease,
+			notes: parseNotes(release.description),
+			downloadUrl: release.download_url,
+		}));
 	const news = announcements.map(localized).map((announcement): NewsEntry => ({
 		kind: 'news',
 		key: String(announcement.id),

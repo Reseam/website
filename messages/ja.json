@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "特記すべき変更のないメンテナンスリリースです。エンジン {engine} で動作します。",
 	"updates_patches": "パッチ",
 	"updates_announcements": "お知らせ",
+	"updates_prerelease": "プレリリース",
 	"updates_meta_title": "アップデート · Reseam",
 	"updates_title": "アップデート",
 	"updates_lead": "Reseam Patches と Reseam Manager のリリース、および Reseam からのニュース。",

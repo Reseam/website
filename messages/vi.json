@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "Bản phát hành bảo trì, không có thay đổi đáng chú ý. Chạy trên engine {engine}.",
 	"updates_patches": "Bản vá",
 	"updates_announcements": "Thông cáo",
+	"updates_prerelease": "Bản phát hành trước",
 	"updates_meta_title": "Bản cập nhật · Reseam",
 	"updates_title": "Bản cập nhật",
 	"updates_lead": "Các bản phát hành của Reseam Patches và Reseam Manager, cùng tin tức từ Reseam.",

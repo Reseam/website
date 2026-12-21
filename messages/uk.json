@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "Технічний випуск без помітних змін. Працює на рушії {engine}.",
 	"updates_patches": "Патчі",
 	"updates_announcements": "Оголошення",
+	"updates_prerelease": "Попередній випуск",
 	"updates_meta_title": "Оновлення · Reseam",
 	"updates_title": "Оновлення",
 	"updates_lead": "Випуски Reseam Patches і Reseam Manager та новини від Reseam.",

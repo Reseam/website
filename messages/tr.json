@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "Belirtilecek değişiklik içermeyen bakım sürümü. Motor {engine} üzerinde çalışır.",
 	"updates_patches": "Yamalar",
 	"updates_announcements": "Duyurular",
+	"updates_prerelease": "Ön sürüm",
 	"updates_meta_title": "Güncellemeler · Reseam",
 	"updates_title": "Güncellemeler",
 	"updates_lead": "Reseam Patches ve Reseam Manager sürümleri ve Reseam'den haberler.",

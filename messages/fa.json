@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "نسخهٔ نگهداری، بدون تغییر قابل ذکر. روی موتور {engine} اجرا می‌شود.",
 	"updates_patches": "وصله‌ها",
 	"updates_announcements": "اطلاعیه‌ها",
+	"updates_prerelease": "پیش‌انتشار",
 	"updates_meta_title": "به‌روزرسانی‌ها · Reseam",
 	"updates_title": "به‌روزرسانی‌ها",
 	"updates_lead": "نسخه‌های Reseam Patches و Reseam Manager، و اخبار Reseam.",

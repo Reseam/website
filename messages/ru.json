@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "Технический выпуск без заметных изменений. Работает на движке {engine}.",
 	"updates_patches": "Патчи",
 	"updates_announcements": "Объявления",
+	"updates_prerelease": "Предварительный выпуск",
 	"updates_meta_title": "Обновления · Reseam",
 	"updates_title": "Обновления",
 	"updates_lead": "Выпуски Reseam Patches и Reseam Manager и новости Reseam.",

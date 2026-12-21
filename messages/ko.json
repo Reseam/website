@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "알릴 만한 변경사항이 없는 유지보수 버전입니다. 엔진 {engine}에서 실행됩니다.",
 	"updates_patches": "패치",
 	"updates_announcements": "공지",
+	"updates_prerelease": "사전 출시 버전",
 	"updates_meta_title": "업데이트 · Reseam",
 	"updates_title": "업데이트",
 	"updates_lead": "Reseam Patches와 Reseam Manager의 출시 소식, Reseam의 뉴스입니다.",

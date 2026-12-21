@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "إصدار صيانة بلا تغييرات تستحق الذكر. يعمل على المحرك {engine}.",
 	"updates_patches": "التعديلات",
 	"updates_announcements": "التنويهات",
+	"updates_prerelease": "إصدار تجريبي",
 	"updates_meta_title": "التحديثات · Reseam",
 	"updates_title": "التحديثات",
 	"updates_lead": "إصدارات Reseam Patches وReseam Manager، وأخبار Reseam.",

@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "مینٹیننس ریلیز، کوئی قابل ذکر تبدیلی نہیں۔ انجن {engine} پر چلتی ہے۔",
 	"updates_patches": "پیچز",
 	"updates_announcements": "اعلانات",
+	"updates_prerelease": "پری ریلیز",
 	"updates_meta_title": "اپ ڈیٹس · Reseam",
 	"updates_title": "اپ ڈیٹس",
 	"updates_lead": "Reseam Patches اور Reseam Manager کی ریلیزز، اور Reseam کی خبریں۔",

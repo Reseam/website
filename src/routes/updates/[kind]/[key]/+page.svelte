@@ -37,7 +37,7 @@
 			<ChevronLeft size={16} class="rtl:-scale-x-100" />
 			{m.update_all()}
 		</a>
-		{#if entry.kind === 'news'}<div><EntryBadge {entry} /></div>{/if}
+		{#if entry.kind === 'news' || entry.prerelease}<div><EntryBadge {entry} /></div>{/if}
 		<h1 class="text-headline-large sm:text-display-medium">{entry.title}</h1>
 		<p class="flex flex-wrap gap-3 text-body-medium text-on-surface-variant">
 			<time datetime={entry.date}>{longDate(entry.date)}</time>

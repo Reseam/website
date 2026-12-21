@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "維護版本，沒有需要說明的變更。在引擎 {engine} 上執行。",
 	"updates_patches": "修補程式",
 	"updates_announcements": "公告",
+	"updates_prerelease": "搶先版",
 	"updates_meta_title": "更新 · Reseam",
 	"updates_title": "更新",
 	"updates_lead": "Reseam Patches 和 Reseam Manager 的版本發布，以及 Reseam 的新聞。",

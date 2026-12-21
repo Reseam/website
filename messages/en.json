@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "Maintenance release with no changes to note. Runs on engine {engine}.",
 	"updates_patches": "Patches",
 	"updates_announcements": "Announcements",
+	"updates_prerelease": "Pre-release",
 	"updates_meta_title": "Updates · Reseam",
 	"updates_title": "Updates",
 	"updates_lead": "Releases of Reseam Patches and Reseam Manager, and news from Reseam.",

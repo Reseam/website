@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "Versão de manutenção, sem mudanças a destacar. Roda no engine {engine}.",
 	"updates_patches": "Patches",
 	"updates_announcements": "Comunicados",
+	"updates_prerelease": "Pré-lançamento",
 	"updates_meta_title": "Atualizações · Reseam",
 	"updates_title": "Atualizações",
 	"updates_lead": "Versões do Reseam Patches e do Reseam Manager, e notícias do Reseam.",

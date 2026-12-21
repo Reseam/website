@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "रखरखाव वाला रिलीज़, बताने लायक कोई बदलाव नहीं। इंजन {engine} पर चलता है।",
 	"updates_patches": "पैच",
 	"updates_announcements": "घोषणाएँ",
+	"updates_prerelease": "प्री-रिलीज़",
 	"updates_meta_title": "अपडेट · Reseam",
 	"updates_title": "अपडेट",
 	"updates_lead": "Reseam Patches और Reseam Manager के रिलीज़, और Reseam की ख़बरें।",

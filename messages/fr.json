@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "Version de maintenance sans changement notable. Fonctionne avec le moteur {engine}.",
 	"updates_patches": "Patchs",
 	"updates_announcements": "Annonces",
+	"updates_prerelease": "Préversion",
 	"updates_meta_title": "Nouveautés · Reseam",
 	"updates_title": "Nouveautés",
 	"updates_lead": "Les versions de Reseam Patches et de Reseam Manager, et les actualités de Reseam.",

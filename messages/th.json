@@ -358,6 +358,7 @@
 	"notes_maintenance_engine": "รุ่นบำรุงรักษาที่ไม่มีการเปลี่ยนแปลงที่ต้องแจ้ง ทำงานบนเอนจิน {engine}",
 	"updates_patches": "แพตช์",
 	"updates_announcements": "ประกาศ",
+	"updates_prerelease": "รุ่นก่อนเผยแพร่",
 	"updates_meta_title": "อัปเดต · Reseam",
 	"updates_title": "อัปเดต",
 	"updates_lead": "รุ่นเผยแพร่ของ Reseam Patches และ Reseam Manager และข่าวจาก Reseam",
