@@ -7,6 +7,8 @@ ARG FORGEJO_TOKEN
 ENV FORGEJO_TOKEN=$FORGEJO_TOKEN
 ARG TURNSTILE_SITE_KEY
 ENV TURNSTILE_SITE_KEY=$TURNSTILE_SITE_KEY
+# The build reads the API, so a new patches release must not reuse the cached build.
+ADD https://api.reseam.app/patches.json /tmp/patches.json
 RUN bun run build
 
 FROM nginx:alpine
