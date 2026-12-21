@@ -1,7 +1,15 @@
 <script lang="ts">
 	import Package from '@lucide/svelte/icons/package';
 
-	let { icon, size }: { icon?: string; size: number } = $props();
+	let {
+		icon,
+		size,
+		shape = 'rounded-full',
+	}: {
+		icon?: string;
+		size: number;
+		shape?: 'rounded-full' | 'rounded-sm' | 'rounded-lg' | 'rounded-lg-increased';
+	} = $props();
 
 	let failed = $state<string>();
 </script>
@@ -15,14 +23,17 @@
 		loading="lazy"
 		referrerpolicy="no-referrer"
 		onerror={() => (failed = icon)}
-		class="shrink-0 rounded-full"
+		class={['shrink-0', shape]}
 	/>
 {:else}
 	<span
 		aria-hidden="true"
 		style:width="{size}px"
 		style:height="{size}px"
-		class="grid shrink-0 place-items-center rounded-full bg-surface-container-highest text-on-surface-variant"
+		class={[
+			'grid shrink-0 place-items-center bg-surface-container-highest text-on-surface-variant',
+			shape,
+		]}
 	>
 		<Package size={size / 2} />
 	</span>

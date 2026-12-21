@@ -7,6 +7,8 @@ export type ReleaseResponse = {
 
 export type AppInfo = { name: string; icon?: string };
 
+export type ShowcaseApp = { id: string; count: number; patches: string[] };
+
 /** A bundle the community organization lists, as `/v1/community` returns it. */
 export type CommunityBundle = {
 	slug: string;

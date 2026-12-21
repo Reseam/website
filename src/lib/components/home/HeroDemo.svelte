@@ -1,22 +1,23 @@
 <script lang="ts">
-	import Play from '@lucide/svelte/icons/play';
-	import ShieldCheck from '@lucide/svelte/icons/shield-check';
-	import Smartphone from '@lucide/svelte/icons/smartphone';
-	import { onMount } from 'svelte';
-	import { cubicOut } from 'svelte/easing';
-	import { prefersReducedMotion } from 'svelte/motion';
-	import { fly, scale, slide } from 'svelte/transition';
+	import EyeOff from '@lucide/svelte/icons/eye-off';
+	import Headphones from '@lucide/svelte/icons/headphones';
+	import MegaphoneOff from '@lucide/svelte/icons/megaphone-off';
+	import Moon from '@lucide/svelte/icons/moon';
 	import { Label } from 'bits-ui';
+	import { onMount } from 'svelte';
+	import { prefersReducedMotion } from 'svelte/motion';
 	import Switch from '#lib/components/ui/Switch.svelte';
 	import { m } from '#lib/paraglide/messages.js';
+	import DemoApp from './DemoApp.svelte';
 
 	const patches = $state([
-		{ id: 'ads', label: m.steps_toggle_ads, on: false },
-		{ id: 'dark', label: m.steps_toggle_dark, on: false },
-		{ id: 'play', label: m.steps_toggle_background, on: false },
-		{ id: 'tracking', label: m.steps_toggle_tracking, on: false },
+		{ id: 'ads', label: m.steps_toggle_ads, icon: MegaphoneOff, on: false },
+		{ id: 'dark', label: m.steps_toggle_dark, icon: Moon, on: false },
+		{ id: 'play', label: m.steps_toggle_background, icon: Headphones, on: false },
+		{ id: 'tracking', label: m.steps_toggle_tracking, icon: EyeOff, on: false },
 	]);
 	const on = (id: string) => patches.find((patch) => patch.id === id)!.on;
+	const app = $derived({ ads: !on('ads'), player: on('play'), trackers: !on('tracking') });
 
 	let playing = $state(true);
 
@@ -36,99 +37,43 @@
 	});
 </script>
 
-{#snippet screen(app: string, dot: string, halo: string)}
-	<span
-		class="absolute inset-x-0 top-0 mx-auto h-4 w-20 rounded-b-md bg-(--line) transition-colors duration-700"
-	></span>
-	<div class="mt-6 mb-3 flex items-center gap-3 px-1">
-		<span class="grid size-8 place-items-center rounded-full {halo}"
-			><span class="size-4 rounded-full {dot}"></span></span
-		>
-		<span class="grid flex-1 gap-1.5">
-			<b class="text-label-small text-(--ink) transition-colors duration-700">{app}</b>
-			<span class="h-2 w-20 rounded-full bg-(--line) transition-colors duration-700"></span>
-		</span>
-	</div>
-{/snippet}
-
-{#snippet feed()}
-	<div
-		class="flex flex-1 flex-col gap-3 rounded-lg bg-(--panel) p-3 transition-colors duration-700"
-	>
-		<div class="aspect-2/1 rounded-sm bg-(--line) transition-colors duration-700"></div>
-		<div class="h-3 w-3/4 shrink-0 rounded-full bg-(--line) transition-colors duration-700"></div>
-		<div class="h-3 w-1/2 shrink-0 rounded-full bg-(--line) transition-colors duration-700"></div>
-	</div>
-{/snippet}
-
-<div class="relative mx-auto h-[33rem] w-full max-w-xl select-none sm:h-[28rem]">
+<div
+	class="flex flex-col items-center justify-center gap-6 select-none sm:flex-row lg:gap-0 xl:gap-8"
+>
 	<div
 		aria-hidden="true"
-		class="dark-phone absolute top-6 left-1/2 hidden h-88 w-56 -translate-x-[calc(50%+170px)] -rotate-6 flex-col rtl:translate-x-[calc(-50%+170px)] rtl:rotate-6 overflow-hidden rounded-xl-increased border-6 border-(--line) bg-(--screen) p-3 shadow-elevation-3 sm:flex"
+		class="relative h-120 w-68 shrink-0 overflow-hidden rounded-xxl border-6 border-phone-dark-line bg-phone-dark ring-1 ring-outline-variant"
 	>
-		{@render screen(m.steps_app_name({ number: 2 }), 'bg-app-violet', 'bg-app-violet/25')}
-		{@render feed()}
+		<DemoApp dark={false} {...app} />
+		<div class={['sweep absolute inset-0', on('dark') && 'swept']}>
+			<DemoApp dark {...app} />
+		</div>
+		<div class={['sweep edge absolute inset-0 bg-primary', on('dark') && 'swept']}></div>
+		<span class="absolute inset-x-0 top-2.5 mx-auto size-3 rounded-full bg-surface-container-lowest"
+		></span>
 	</div>
 
 	<div
-		aria-hidden="true"
-		class={[
-			'absolute top-6 left-1/2 z-10 flex h-80 w-48 -translate-x-1/2 flex-col overflow-hidden rounded-xl-increased border-6 border-(--line) bg-(--screen) p-3 shadow-elevation-3 transition-colors duration-700 sm:h-88 sm:w-56 sm:-translate-x-[calc(50%+90px)] sm:rtl:translate-x-[calc(-50%+90px)]',
-			on('dark') ? 'dark-phone' : 'light-phone',
-		]}
+		class="z-10 w-full max-w-80 rounded-xl border border-outline-variant bg-surface-container-low p-5 shadow-elevation-3 sm:w-68 lg:-ms-8 xl:ms-0 xl:w-80"
 	>
-		{@render screen(m.steps_app_name({ number: 1 }), 'bg-app-blue', 'bg-app-blue/20')}
-		{#if on('tracking')}
-			<span
-				in:scale={{ start: 0.6, duration: 280, easing: cubicOut }}
-				class="absolute end-4 top-9 grid size-6 place-items-center rounded-full bg-primary/20 text-primary"
-			>
-				<ShieldCheck size={12} />
-			</span>
-		{/if}
-		{#if !on('ads')}
-			<div transition:slide={{ duration: 400 }} class="shrink-0">
-				<div
-					class="mb-3 grid justify-items-center gap-1.5 rounded-lg border border-error/30 bg-error/10 p-2.5"
-				>
-					<span class="text-label-small tracking-widest text-error uppercase"
-						>{m.demo_sponsored()}</span
-					>
-					<span class="h-9 w-full rounded-sm bg-error/25"></span>
-				</div>
-			</div>
-		{/if}
-		{@render feed()}
-		{#if on('play')}
-			<div
-				in:fly={{ y: 16, duration: 350, easing: cubicOut }}
-				class="absolute inset-x-2 bottom-2 flex items-center gap-2 rounded-lg bg-primary px-3 py-2 text-on-primary shadow-elevation-3"
-			>
-				<span class="grid size-6 place-items-center rounded-sm bg-on-primary/20"
-					><Play size={10} fill="currentColor" /></span
-				>
-				<span class="grid flex-1 gap-1"
-					><span class="h-2 w-3/4 rounded-full bg-on-primary/40"></span><span
-						class="h-1.5 w-1/2 rounded-full bg-on-primary/25"
-					></span></span
-				>
-			</div>
-		{/if}
-	</div>
-
-	<div
-		class="absolute bottom-0 left-1/2 z-20 w-60 -translate-x-1/2 rounded-xl border border-outline-variant bg-surface-container-low p-5 shadow-elevation-3 sm:top-1/2 sm:bottom-auto sm:translate-x-[calc(-50%+150px)] sm:-translate-y-1/2 sm:rtl:-translate-x-[calc(50%+150px)]"
-	>
-		<p class="mb-3 flex items-center gap-2 border-b border-outline-variant pb-3 text-label-large">
-			<span class="grid size-6 place-items-center rounded-sm bg-primary-container text-primary"
-				><Smartphone size={14} /></span
-			>
-			{m.demo_apply()}
+		<p class="text-title-medium">{m.demo_apply()}</p>
+		<p class="text-body-medium text-on-surface-variant">
+			{m.patcher_selected({ count: patches.filter((patch) => patch.on).length })}
 		</p>
-		<ul class="grid gap-1">
+		<ul class="mt-4 grid gap-1">
 			{#each patches as patch (patch.id)}
-				<li class="flex items-center justify-between gap-4 py-1">
-					<Label.Root for="demo-{patch.id}" class="text-label-large">{patch.label()}</Label.Root>
+				<li class="flex min-h-13 items-center gap-3">
+					<span
+						class={[
+							'grid size-9 shrink-0 place-items-center rounded-md transition-colors duration-300',
+							patch.on
+								? 'bg-primary-container text-primary'
+								: 'bg-surface-container-high text-on-surface-variant',
+						]}><patch.icon size={18} /></span
+					>
+					<Label.Root for="demo-{patch.id}" class="flex-1 cursor-pointer text-label-large"
+						>{patch.label()}</Label.Root
+					>
 					<Switch
 						id="demo-{patch.id}"
 						bind:checked={patch.on}
@@ -149,16 +94,44 @@
 </div>
 
 <style>
-	.light-phone {
-		--screen: var(--color-phone-light);
-		--panel: var(--color-white);
-		--line: var(--color-phone-light-line);
-		--ink: var(--color-phone-dark-line);
+	@property --seam {
+		syntax: '<percentage>';
+		inherits: false;
+		initial-value: -16%;
 	}
-	.dark-phone {
-		--screen: var(--color-phone-dark);
-		--panel: color-mix(in oklch, var(--color-phone-dark-line) 40%, transparent);
-		--line: var(--color-phone-dark-line);
-		--ink: var(--color-phone-light-line);
+
+	/* The new look sweeps in along a jagged seam, like the one between the logo's two pieces. */
+	.sweep {
+		--seam: -16%;
+		transition: --seam 900ms var(--ease-emphasized);
+		clip-path: polygon(
+			-20% 0,
+			var(--seam) 0,
+			calc(var(--seam) + 12%) 22%,
+			calc(var(--seam) - 4%) 40%,
+			calc(var(--seam) + 14%) 62%,
+			calc(var(--seam) + 2%) 80%,
+			calc(var(--seam) + 10%) 100%,
+			-20% 100%
+		);
+	}
+	.swept {
+		--seam: 106%;
+	}
+	.edge {
+		clip-path: polygon(
+			var(--seam) 0,
+			calc(var(--seam) + 12%) 22%,
+			calc(var(--seam) - 4%) 40%,
+			calc(var(--seam) + 14%) 62%,
+			calc(var(--seam) + 2%) 80%,
+			calc(var(--seam) + 10%) 100%,
+			calc(var(--seam) + 8%) 100%,
+			calc(var(--seam) + 0%) 80%,
+			calc(var(--seam) + 12%) 62%,
+			calc(var(--seam) - 6%) 40%,
+			calc(var(--seam) + 10%) 22%,
+			calc(var(--seam) - 2%) 0
+		);
 	}
 </style>

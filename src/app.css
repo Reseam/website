@@ -73,13 +73,14 @@
 	--color-outline: #919191;
 	--color-outline-variant: #393939;
 
-	/* Website only: the phone mockups on the home page and the dialog scrim */
+	/* Website only: the phone mockups and Discord link on the home page, and the dialog scrim */
 	--color-app-blue: #4588f7;
 	--color-app-violet: #8860ea;
 	--color-phone-light: #f8f8fa;
 	--color-phone-light-line: #dcdee1;
 	--color-phone-dark: #0e0f12;
 	--color-phone-dark-line: #27292c;
+	--color-discord: #5865f2;
 	--color-white: #ffffff;
 	--color-scrim: rgb(10 10 10 / 0.7);
 
@@ -322,6 +323,14 @@
 		animation-iteration-count: 1 !important;
 		transition-duration: 0.01ms !important;
 	}
+}
+
+/* The two halves of a picture split along a jagged seam, like the two pieces of the logo. */
+@utility seam-start {
+	clip-path: polygon(0 0, 50% 0, 50% 24%, 38% 40%, 60% 54%, 43% 69%, 50% 100%, 0 100%);
+}
+@utility seam-end {
+	clip-path: polygon(100% 0, 50% 0, 50% 24%, 38% 40%, 60% 54%, 43% 69%, 50% 100%, 100% 100%);
 }
 
 @utility field {

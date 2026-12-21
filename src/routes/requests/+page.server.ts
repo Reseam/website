@@ -1,13 +1,11 @@
 import { groupByApp, packagesOf } from '#lib/catalog.ts';
-import { fetchRequests } from '#lib/requests.svelte.ts';
-import { apps, patches } from '#lib/server/api.ts';
-import { DEFAULT_API_URL } from '#lib/settings.svelte.ts';
+import { apps, patches, requests } from '#lib/server/api.ts';
 
 export async function load() {
-	const [requests, release, names] = await Promise.all([
-		fetchRequests(DEFAULT_API_URL),
-		patches(),
-		apps(),
-	]);
-	return { requests, packages: packagesOf(groupByApp(release.release.patches ?? [])), apps: names };
+	const [list, release, names] = await Promise.all([requests(), patches(), apps()]);
+	return {
+		requests: list,
+		packages: packagesOf(groupByApp(release.release.patches ?? [])),
+		apps: names,
+	};
 }
