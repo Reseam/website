@@ -36,9 +36,15 @@
 		<a
 			href={localizeHref(link.href)}
 			aria-current={current(link.href) ? 'page' : undefined}
-			class={[navItem, 'aria-[current=page]:text-on-surface', mobile && 'py-3']}
+			class={[
+				navItem,
+				'flex items-center gap-1.5 whitespace-nowrap aria-[current=page]:text-on-surface',
+				mobile && 'py-3',
+			]}
 		>
 			{link.label()}
+			{#if unread && link.href === '/updates/'}<span class="size-2 rounded-full bg-primary"
+				></span>{/if}
 		</a>
 	{/each}
 {/snippet}
@@ -51,7 +57,7 @@
 			/>
 			Reseam
 		</a>
-		<nav aria-label={m.nav_main()} class="hidden items-center gap-7 md:flex">
+		<nav aria-label={m.nav_main()} class="hidden items-center gap-6 lg:flex xl:gap-7">
 			{@render links(false)}
 		</nav>
 		<div class="flex items-center gap-1">
@@ -60,29 +66,30 @@
 				icon={Megaphone}
 				href={localizeHref('/updates/')}
 				dot={unread}
+				class="lg:hidden"
 			/>
 			{#if locales.length > 1}<LanguageMenu />{/if}
 			<IconLink
 				label={m.nav_settings()}
 				icon={Settings}
 				onclick={() => (settingsOpen = true)}
-				class="max-md:hidden"
+				class="max-lg:hidden"
 			/>
 			<IconLink
 				label={m.nav_download()}
 				icon={Download}
 				href={localizeHref('/download/')}
-				class="md:hidden"
+				class="lg:hidden"
 			/>
 			<Collapsible.Trigger
-				class="md:hidden {buttonClass('ghost', 'icon')}"
+				class="lg:hidden {buttonClass('ghost', 'icon')}"
 				aria-label={m.nav_menu()}
 			>
 				{#if menuOpen}<X size={18} />{:else}<Menu size={18} />{/if}
 			</Collapsible.Trigger>
 		</div>
 	</header>
-	<Collapsible.Content class="collapsible md:hidden">
+	<Collapsible.Content class="collapsible lg:hidden">
 		<nav
 			aria-label={m.nav_main()}
 			class="container-page flex flex-col border-b border-outline-variant pb-3"

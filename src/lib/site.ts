@@ -19,9 +19,10 @@ export const SOCIALS = [
 export type ImageAsset = { src: string; alt: string; width: number; height: number };
 
 export const NAV = [
+	{ label: m.nav_download, href: '/download/' },
+	{ label: m.nav_updates, href: '/updates/' },
+	{ label: m.nav_requests, href: '/requests/' },
 	{ label: m.nav_patches, href: '/patches/' },
 	{ label: m.nav_patch_online, href: '/patch/' },
-	{ label: m.nav_download, href: '/download/' },
-	{ label: m.nav_requests, href: '/requests/' },
 	{ label: m.nav_docs, href: '/docs/' },
 ] as const;

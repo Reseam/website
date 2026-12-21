@@ -3,18 +3,11 @@
 	import GitHub from '#lib/components/brand/GitHub.svelte';
 	import { m } from '#lib/paraglide/messages.js';
 	import { localizeHref } from '#lib/paraglide/runtime.js';
-	import { MIRROR_URL, SOCIALS, SOURCE_URL } from '#lib/site.ts';
+	import { MIRROR_URL, NAV, SOCIALS, SOURCE_URL } from '#lib/site.ts';
 	import IconLink from './IconLink.svelte';
 	import Logo from './Logo.svelte';
 
-	const links = [
-		{ label: m.nav_patches, href: '/patches/' },
-		{ label: m.nav_patch_online, href: '/patch/' },
-		{ label: m.nav_docs, href: '/docs/' },
-		{ label: m.nav_updates, href: '/updates/' },
-		{ label: m.nav_requests, href: '/requests/' },
-		{ label: m.nav_donations, href: '/donate/' },
-	];
+	const links = [...NAV, { label: m.nav_donations, href: '/donate/' }];
 
 	const sources = [
 		{ label: m.footer_source, href: SOURCE_URL, icon: Forgejo },
