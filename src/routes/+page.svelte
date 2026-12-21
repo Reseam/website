@@ -7,6 +7,7 @@
 	import GitHub from '#lib/components/brand/GitHub.svelte';
 	import HeroDemo from '#lib/components/home/HeroDemo.svelte';
 	import Steps from '#lib/components/home/Steps.svelte';
+	import Team from '#lib/components/home/Team.svelte';
 	import PageMeta from '#lib/components/layout/PageMeta.svelte';
 	import Button from '#lib/components/ui/Button.svelte';
 	import { m } from '#lib/paraglide/messages.js';
@@ -97,6 +98,8 @@
 		>
 	{/snippet}
 </CallToAction>
+
+<Team />
 
 <CallToAction id="support" title={m.home_support_title()} subtitle={m.home_support_subtitle()}>
 	{#snippet action()}
